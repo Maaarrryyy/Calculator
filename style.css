@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base */
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f7fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: #333;
+}
+.calculator {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  width: 360px;
+  max-width: 95%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Display */
+.display {
+  background: #eef2f7;
+  padding: 16px;
+  text-align: right;
+}
+#expression {
+  min-height: 32px;
+  font-size: 1.2rem;
+  color: #666;
+}
+#result {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #222;
+  margin-top: 6px;
+}
+
+/* Buttons */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  padding: 16px;
+}
+.btn {
+  padding: 16px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.btn.num {
+  background: #f9fafc;
+}
+.btn.operator {
+  background: #e5ecf6;
+  color: #0056d6;
+}
+.btn.fn {
+  background: #eaf7f2;
+  color: #0d7c4c;
+}
+.btn.action {
+  background: #fdeaea;
+  color: #c0392b;
+}
+.btn.equal {
+  background: #0056d6;
+  color: #fff;
+  grid-column: span 1;
+}
+.btn:hover {
+  opacity: 0.85;
+  transform: translateY(1px);
+}
+
+/* History */
+.history {
+  border-top: 1px solid #ddd;
+  padding: 12px 16px;
+  max-height: 150px;
+  overflow-y: auto;
+  font-size: 0.9rem;
+}
+.history header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+#clearHistory {
+  cursor: pointer;
+  color: #c0392b;
+}
+.history-item {
+  margin-bottom: 6px;
+  cursor: pointer;
+}
+.history-item span {
+  color: #555;
+}
